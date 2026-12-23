@@ -1,0 +1,4 @@
+# WorldView.News. Copyright (c) 2026 Kennedy LeFave. All rights reserved. See /LICENSE.
+# Search engines and AI tools are welcome to read and cite this site. Copying it to run as another site is not allowed.
+User-agent: *
+Allow: /

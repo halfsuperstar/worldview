@@ -1,0 +1,49 @@
+WorldView.News
+Copyright (c) 2026 Kennedy LeFave. All rights reserved.
+
+This website, including its design, layout, page structure, text, summaries, analysis, "Hot Take"
+and section formats, selection and arrangement of stories, social-trends dashboard, graphics, icons,
+style sheets and scripts, is the property of Kennedy LeFave.
+
+You may view the site in a web browser for personal reading. Search engines and AI tools are
+welcome to read, index, summarize and quote the site, with a link back to it. No other license is
+granted: you may not copy, reproduce, republish, mirror, adapt, create derivative works from, or
+sell any part of this site or this repository, or use its design, layout or content to build or
+run another site, without prior written permission from Kennedy LeFave.
+
+News photos and headlines shown on the site belong to their publishers and photographers and are
+linked from their own servers; they are not licensed here.
+
+-------------------------------------------------------------------------------------------------
+Third-party components, used under their own licenses (these notices are kept as those licenses
+require; nothing above applies to these components):
+
+Bootstrap Grid v5.3.7 (assets/omnibus/bootstrap-grid.min.css)
+  Copyright (c) 2011-2025 The Bootstrap Authors. MIT License.
+  https://github.com/twbs/bootstrap/blob/main/LICENSE
+
+normalize.css v8.0.1 (inside assets/omnibus/main.css)
+  Copyright (c) Nicolas Gallagher and Jonathan Neal. MIT License.
+  https://github.com/necolas/normalize.css/blob/master/LICENSE.md
+
+MIT License text for the two components above:
+  Permission is hereby granted, free of charge, to any person obtaining a copy of this software
+  and associated documentation files (the "Software"), to deal in the Software without
+  restriction, including without limitation the rights to use, copy, modify, merge, publish,
+  distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the
+  Software is furnished to do so, subject to the following conditions:
+  The above copyright notice and this permission notice shall be included in all copies or
+  substantial portions of the Software.
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+  BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+  NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+  DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+DM Sans (assets/omnibus/fonts/dmsans-latin.woff2)
+  Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts).
+  Bricolage Grotesque (assets/omnibus/fonts/bricolage-latin.woff2)
+  Copyright 2022 The Bricolage Grotesque Project Authors
+  (https://github.com/ateliertriay/bricolage).
+  Both are licensed under the SIL Open Font License, Version 1.1:
+  https://openfontlicense.org/open-font-license-official-text/
